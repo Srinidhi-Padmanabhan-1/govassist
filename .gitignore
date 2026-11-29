@@ -1,0 +1,13 @@
+governance_env/
+.env
+__pycache__/
+*.pyc
+data/raw/
+data/chroma_db/
+.env
+governance_env/
+data/raw/
+data/chroma_db/
+data/exports/
+__pycache__/
+*.zip
